@@ -1,0 +1,52 @@
+[
+  {
+    "id": "vica-production",
+    "name": "ViCA Production",
+    "status": "ACTIVE",
+    "description": "独立系VTuberのための組織（旧 Virtual Creators Association）。",
+    "purpose": "個人勢クリエイターの活動基盤を整える。",
+    "image": "",
+    "links": [],
+    "history": []
+  },
+  {
+    "id": "vicaproject",
+    "name": "ViCAProject",
+    "status": "ACTIVE",
+    "description": "ViCA Production のサイト／コミュニティ。",
+    "purpose": "クリエイター同士の交流と情報共有。",
+    "image": "",
+    "links": [],
+    "history": []
+  },
+  {
+    "id": "vocal-studio",
+    "name": "VOCAL STUDIO",
+    "status": "PLANNING",
+    "description": "詳細は準備中です。",
+    "purpose": "（未確定）",
+    "image": "",
+    "links": [],
+    "history": []
+  },
+  {
+    "id": "lingua",
+    "name": "LINGUA",
+    "status": "PLANNING",
+    "description": "詳細は準備中です。",
+    "purpose": "（未確定）",
+    "image": "",
+    "links": [],
+    "history": []
+  },
+  {
+    "id": "ai-concept",
+    "name": "個人AI関連構想",
+    "status": "PLANNING",
+    "description": "構想段階です。",
+    "purpose": "（未確定）",
+    "image": "",
+    "links": [],
+    "history": []
+  }
+]
