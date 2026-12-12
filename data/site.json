@@ -1,10 +1,10 @@
 {
   "hero": {
     "kicker": "SAPPHIRE DIGITAL ESTATE",
-    "title": "AOKI CICLO",
+    "title": "ACI",
     "sub": "碧樹シクロ ── 見習い執事",
     "text": "碧樹シクロの活動・作品・世界観を集約した、独自のデジタルクリエイティブ拠点。",
-    "image": "assets/img/charactor.png",
+    "image": "assets/img/charactor.png"
   },
   "profile": {
     "nameJa": "碧樹シクロ",
@@ -122,7 +122,7 @@
       "https://x.com/a_ciclon"
     ]
   ],
-  "mail": "shikulo.aoki@gmail.com",
+  "mail": "ciclo.aoki@protonmail.com",
   "address": "サファイヤ王国",
   "guidelines": [
     [
@@ -141,17 +141,17 @@
   "credits": [
     [
       "illustrator",
-      "母上：R_Macarons 様"
+      "母上：R_Macarons 様",
       "https://x.com/Rina_Macarons"
     ],
     [
       "Live2D model",
-      "父上：歩依 様"
+      "父上：歩依 様",
       "https://x.com/poipoi_7tene"
     ],
     [
       "logo / design",
-      "R_Macarons 様"
+      "R_Macarons 様",
       "同上"
     ]
   ],
