@@ -4,7 +4,7 @@
     "title": "AOKI CICLO",
     "sub": "碧樹シクロ ── 見習い執事",
     "text": "碧樹シクロの活動・作品・世界観を集約した、独自のデジタルクリエイティブ拠点。",
-    "image": "",
+    "image": "assets/img/charactor.png",
     "_note": "立ち絵を追加するには image に 'assets/img/character.png' のようなパスを設定します（空欄の間はシルエット表示）。"
   },
   "profile": {
